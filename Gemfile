@@ -63,4 +63,4 @@ group :test do
 end
 
 gem "devise"
-gem 'brakeman'
+gem 'brakeman', '~> 7.1.0'
